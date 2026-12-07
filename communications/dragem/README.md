@@ -1,4 +1,4 @@
-# Drag ’Em — Drag ’Em for Filth
+# Drag ’Em — 
 
 **The facts do the dragging. You keep your composure.**
 
